@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ExtensionManifest Version="7.0" ExtensionBundleId="com.ahmadabazari.beatcutai.cep" ExtensionBundleVersion="0.2.0" ExtensionBundleName="BeatCut AI">
+  <ExtensionList><Extension Id="com.ahmadabazari.beatcutai.panel" Version="0.2.0"/></ExtensionList>
+  <ExecutionEnvironment>
+    <HostList><Host Name="PPRO" Version="[15.0,99.9]"/></HostList>
+    <LocaleList><Locale Code="All"/></LocaleList>
+    <RequiredRuntimeList><RequiredRuntime Name="CSXS" Version="11.0"/></RequiredRuntimeList>
+  </ExecutionEnvironment>
+  <DispatchInfoList><DispatchInfo><Extension Id="com.ahmadabazari.beatcutai.panel">
+    <DispatchInfo>
+      <Resources><MainPath>./index.html</MainPath><ScriptPath>./host/beatcut.jsx</ScriptPath><CEFCommandLine/></Resources>
+      <Lifecycle><AutoVisible>false</AutoVisible></Lifecycle>
+      <UI><Type>Panel</Type><Menu>BeatCut AI</Menu><Geometry><Size><Width>360</Width><Height>620</Height></Size></Geometry></UI>
+    </DispatchInfo>
+  </Extension></DispatchInfo></DispatchInfoList>
+</ExtensionManifest>
