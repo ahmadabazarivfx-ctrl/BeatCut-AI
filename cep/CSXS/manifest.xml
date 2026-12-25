@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<ExtensionManifest Version="7.0" ExtensionBundleId="com.ahmadabazari.beatcutai.cep" ExtensionBundleVersion="0.2.1" ExtensionBundleName="BeatCut AI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+<ExtensionManifest Version="7.0" ExtensionBundleId="com.ahmadabazari.beatcutai.cep" ExtensionBundleVersion="0.2.2" ExtensionBundleName="BeatCut AI">
   <ExtensionList>
-    <Extension Id="com.ahmadabazari.beatcutai.panel" Version="0.2.1"/>
+    <Extension Id="com.ahmadabazari.beatcutai.panel" Version="0.2.2"/>
   </ExtensionList>
   <ExecutionEnvironment>
     <HostList>
@@ -11,7 +11,7 @@
       <Locale Code="All"/>
     </LocaleList>
     <RequiredRuntimeList>
-      <RequiredRuntime Name="CSXS" Version="11.0"/>
+      <RequiredRuntime Name="CSXS" Version="12.0"/>
     </RequiredRuntimeList>
   </ExecutionEnvironment>
   <DispatchInfoList>
