@@ -11,10 +11,13 @@ This build uses the legacy CEP panel + ExtendScript marker API, avoiding Premier
 
 ## Install on Windows (unsigned developer extension)
 1. Close Premiere Pro.
-2. Copy the entire cep folder to: %APPDATA%\Adobe\CEP\extensions\BeatCutAI (create missing folders).
-3. Enable CEP debug mode by creating a Windows registry string named PlayerDebugMode with value 1 under HKEY_CURRENT_USER\Software\Adobe\CSXS.11.
-4. Start Premiere Pro.
-5. Open Window > Extensions (Legacy) > BeatCut AI. Menu wording may vary by build.
+2. Open this ZIP and enter the cep folder.
+3. Create this folder if it does not exist: %APPDATA%\Adobe\CEP\extensions\BeatCutAI
+4. Copy the CONTENTS of the cep folder (CSXS, host, index.html, main.js, styles.css) into the BeatCutAI folder. CSXS must be directly inside BeatCutAI.
+5. Open Command Prompt and run:
+   reg add "HKCU\Software\Adobe\CSXS.11" /v PlayerDebugMode /t REG_SZ /d 1 /f
+6. Start Premiere Pro.
+7. Open Window > Extensions (Legacy) > BeatCut AI. Menu wording may vary by build.
 
 If the panel is not listed, confirm the CEP runtime/debug setting and restart Premiere.
 
